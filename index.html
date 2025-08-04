@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vishnu Priya M| Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --glow-color: #00ff88;
+      --bg-dark: #0b0f0f;
+      --text-light: #e0ffe6;
+      --box-bg: #101614;
+      --box-border: #1aff99;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Open Sans', monospace;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 2rem;
+      text-align: center;
+      border-bottom: 2px solid var(--glow-color);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: var(--glow-color);
+      margin-bottom: 0.5rem;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background-color: var(--box-bg);
+      border-left: 5px solid var(--box-border);
+      box-shadow: 0 0 20px rgba(0, 255, 136, 0.2);
+      border-radius: 12px;
+      animation: slideInUp 1s ease;
+    }
+
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid var(--glow-color);
+      box-shadow: 0 0 15px rgba(0, 255, 136, 0.7), 0 0 30px rgba(0, 255, 136, 0.4);
+      margin-bottom: 20px;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      transition: transform 0.3s ease;
+    }
+
+    .profile-img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(0, 255, 136, 0.9), 0 0 40px rgba(0, 255, 136, 0.6);
+    }
+
+    .box-title {
+      color: var(--glow-color);
+      font-weight: bold;
+      margin-bottom: 1rem;
+    }
+
+    ul {
+      list-style-type: square;
+      margin-left: 2rem;
+    }
+
+    a {
+      color: var(--glow-color);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      border-top: 1px solid var(--box-border);
+      font-size: 0.9rem;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideInUp {
+      from {
+        transform: translateY(20px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Vishnu Priya M </h1>
+    <h2>Coding with Purpose. Learning from Storms. Rising with Every Commit.</h2>
+  </header>
+
+  <section id="about">
+    <img src="image/vishnu3.jpg" alt="Vishnu's Profile Picture" class="profile-img" />
+    <p>Final year B.Sc CS student, self-taught and fiercely driven. Blending soul and software to build tools that matter. Aspiring full-stack developer aiming for Zoho.</p>
+  </section>
+
+  <section id="projects">
+    <div class="box-title">Projects</div>
+    <ul>
+       <li><strong>SeenMail:</strong> A mindful mail experience with read-tracking, helping users express and track emotional communications. Inspired by mental wellness. Built using Zoho Creator + Deluge scripting.</li>
+      <li><strong>Your Life (Pathfinder App):</strong> A career-guidance tool that speaks in simple language, built for every student and parent regardless of education. Multilingual. Accessible. Soulful. Built with Zoho Creator.</li>
+      <li><strong>Journal of Unsent:</strong> A private, voice-enabled emotional journal for healing grief. (Python + AI planned)</li>
+      <li><strong>Personal Reminder:</strong> A smart, multitasking-friendly time-based reminder system. (Python, Desktop App)</li>
+      <li><strong>F/L Parenting App:</strong> A heart-centered tool for parents & children to connect with empathy. (Design Phase)</li>
+    </ul>
+  </section>
+
+  <section id="certifications">
+    <div class="box-title">Certifications</div>
+    <ul>
+      <li>Virtualization - European Open University</li>
+      <li>Software Engineering Diploma - European Open University</li>
+      <li>Oracle Database Foundation Certificate</li>
+      <li>Ethical Hacking & Cyber Security - Inlustro</li>
+      <li>Database Design & Prototyping - Inlustro</li>
+      <li>AI with Python - European Open University</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <div class="box-title">Contact</div>
+    <p>Email: <a href="mailto:vishnupriyam348@gmail.com">vishnupriyam348@gmail.com</a></p>
+    <div class="contact-links">
+      <a href="https://github.com/Vishnupriya1129" target="_blank">🌿 GitHub: Vishnupriya1129</a>
+      <a href="https://www.linkedin.com/in/vishnu-priya-m-59b9b7370/" target="_blank">💼 LinkedIn: Vishnu Priya</a>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Vishnu Priya. All rights reserved.
+  </footer>
+</body>
+</html>

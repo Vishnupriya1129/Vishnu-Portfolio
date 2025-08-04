@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0e0e15;
+  color: #e0e0f0;
+  line-height: 1.6;
+  padding: 20px;
+}
+.profile-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #00ff88;
+  box-shadow: 0 0 15px rgba(0, 255, 136, 0.7), 0 0 30px rgba(0, 255, 136, 0.4);
+  margin-bottom: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  transition: transform 0.3s ease;
+}
+.profile-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 255, 136, 0.9), 0 0 40px rgba(0, 255, 136, 0.6);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+  padding-bottom: 10px;
+}
+nav h1 {
+  font-size: 2rem;
+  color: #91aaff;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav a {
+  color: #d2d2ff;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  color: #ffffff;
+}
+main {
+  max-width: 900px;
+  margin: 40px auto;
+}
+section {
+  margin-bottom: 60px;
+}
+h2 {
+  margin-bottom: 15px;
+  color: #b4c0ff;
+  font-size: 1.8rem;
+}
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.project {
+  background-color: #1a1a2e;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #1a1a2e;
+  transition: 0.3s ease;
+}
+.project:hover {
+  transform: scale(1.02);
+  background-color: #2a2a40;
+}
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  list-style: none;
+}
+.skills-list li {
+  background-color: #191935;
+  padding: 10px 15px;
+  border-radius: 8px;
+  color: #d9d9ff;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: #777;
+  border-top: 1px solid #333;
+}
